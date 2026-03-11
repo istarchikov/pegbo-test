@@ -25,14 +25,22 @@ Agents must keep requirements, test cases, and TestRail synchronization consiste
 ## Test Case Authoring
 - Store local test cases in `docs/test-cases/*.case.json`.
 - Use one logical test scenario per file.
+- Create only functional, end-to-end, and integration test cases.
+- Do not create backend test cases.
 - Minimum required fields for new cases: `section_id`, `title`.
 - For existing TestRail cases, include `id` and update in place.
+- Use short but informative titles for test cases.
+- Include Jira field with ticket key in `PS-####` format; extract it from the PDF field "Link to Jira" and keep only `PS-` plus the first four digits after it.
+- Always provide explicit `Steps`.
+- Always provide explicit `Expected result`.
 - Prefer clear, atomic steps with expected results.
 
 ## TestRail Operations
 - Use `scripts/testrail_sync.py` for create/update operations.
 - Default to `--dry-run` before real sync.
 - Do not push anything to TestRail unless user explicitly requests sync.
+- Before adding test cases to TestRail, ask the user for the target section link.
+- Do not create TestRail sections automatically.
 - Never delete sections, test cases, or files in TestRail.
 - If duplicates are detected, stop and ask the user how to proceed before making changes.
 - In duplicate reports, list conflicting options: by `id` for test cases, and by title for both sections and test cases.
