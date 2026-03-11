@@ -1,0 +1,15 @@
+{
+  "title": "Multiple roles in one project are grouped by project",
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "2m",
+  "refs": "PS-7920",
+  "custom_preconds": "Authorized user opened Project tab; contractor participates in one project in several roles.",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "custom_steps": "<ol><li>Open Project tab for contractor with multiple roles in same project.</li><li>Inspect role details inside grouped project item.</li></ol>",
+  "custom_expected": "When contractor has multiple roles in one project, entries are grouped by project.",
+  "id": 26915
+}

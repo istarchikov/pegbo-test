@@ -1,0 +1,15 @@
+{
+  "title": "Contacts tab shows contact persons from user account and crawling/invites",
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "2m",
+  "refs": "PS-7920",
+  "custom_preconds": "Authorized user opened contractor card; contractor has contacts from user account and from crawling/invites.",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "custom_steps": "<ol><li>Open contractor card and navigate to Contacts tab.</li><li>Review contacts added through user account.</li><li>Review contacts added during crawling or from building-connected invites.</li></ol>",
+  "custom_expected": "Contacts tab shows contact persons from user account and from crawling/building-connected invites.",
+  "id": 26907
+}

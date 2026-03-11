@@ -2,6 +2,9 @@
 
 This catalog tracks requirement documents stored in this repository.
 
+## Standards
+- PDF text extraction and OCR fallback: `docs/requirements/PDF_TEXT_EXTRACTION.md`
+
 ## Features
 
 ### contractor-card-consolidated-trade-partners

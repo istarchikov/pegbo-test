@@ -1,0 +1,15 @@
+{
+  "title": "Contact entry shows required fields",
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "2m",
+  "refs": "PS-7920",
+  "custom_preconds": "Authorized user opened Contacts tab; at least one contact exists.",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "custom_steps": "<ol><li>Open any contact entry in Contacts tab.</li><li>Check displayed fields for the contact.</li><li>Check Position field behavior.</li></ol>",
+  "custom_expected": "Each contact displays first name, last name, email, phone number, and position when available.",
+  "id": 26909
+}

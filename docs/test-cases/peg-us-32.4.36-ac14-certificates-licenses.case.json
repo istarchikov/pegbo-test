@@ -1,0 +1,15 @@
+{
+  "title": "Certificates tab shows contractor certificates and licenses",
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "2m",
+  "refs": "PS-7920",
+  "custom_preconds": "Authorized user opened contractor card; contractor has certificates/licenses data.",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "custom_steps": "<ol><li>Open Certificates tab in contractor card.</li><li>Review displayed records.</li></ol>",
+  "custom_expected": "Certificates tab shows contractor certificates and licenses.",
+  "id": 26919
+}

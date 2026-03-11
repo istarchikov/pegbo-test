@@ -1,0 +1,15 @@
+{
+  "title": "Activity View opens audit log calls and emails for outreach campaign",
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "2m",
+  "refs": "PS-7920",
+  "custom_preconds": "Authorized user opened Outreach tab; activity data exists for contractor in campaign.",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "custom_steps": "<ol><li>Locate Activity column in campaign row and click View.</li><li>Inspect activity details in opened view.</li></ol>",
+  "custom_expected": "Activity View opens audit log details with calls and emails for the selected outreach campaign.",
+  "id": 26917
+}

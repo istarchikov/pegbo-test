@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import base64
+import html
 import json
 import os
 import sys
@@ -116,14 +117,21 @@ def build_payload(case_data: dict[str, Any], steps_field: str) -> dict[str, Any]
         "milestone_id",
         "refs",
         "custom_preconds",
+        "custom_steps",
+        "custom_expected",
     ]
     for field in passthrough_fields:
         value = case_data.get(field)
         if value is not None:
             payload[field] = value
 
+    if "custom_steps" in payload and not isinstance(payload["custom_steps"], str):
+        raise ValueError("Field 'custom_steps' must be a string")
+    if "custom_expected" in payload and not isinstance(payload["custom_expected"], str):
+        raise ValueError("Field 'custom_expected' must be a string")
+
     steps = case_data.get("steps")
-    if steps is not None:
+    if steps is not None and "custom_steps" not in payload:
         if not isinstance(steps, list):
             raise ValueError("Field 'steps' must be a list")
         normalized_steps: list[dict[str, str]] = []
@@ -135,6 +143,16 @@ def build_payload(case_data: dict[str, Any], steps_field: str) -> dict[str, Any]
             if not content:
                 raise ValueError(f"Step #{index} is missing 'content'")
             normalized_steps.append({"content": content, "expected": expected})
+        payload["custom_steps"] = (
+            "<ol>"
+            + "".join(f"<li>{html.escape(step['content'])}</li>" for step in normalized_steps)
+            + "</ol>"
+        )
+        if "custom_expected" not in payload:
+            for step in reversed(normalized_steps):
+                if step["expected"]:
+                    payload["custom_expected"] = step["expected"]
+                    break
         payload[steps_field] = normalized_steps
 
     custom_fields = case_data.get("custom_fields")

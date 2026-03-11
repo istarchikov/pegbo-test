@@ -1,0 +1,15 @@
+{
+  "title": "Risk management tab shows OSHA incidents for contractor",
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "2m",
+  "refs": "PS-7920",
+  "custom_preconds": "Authorized user opened contractor card; contractor has linked OSHA incidents.",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "custom_steps": "<ol><li>Open Risk management tab in contractor card.</li><li>Review incident list for current contractor.</li></ol>",
+  "custom_expected": "Risk management tab shows OSHA incidents linked to the contractor when such incidents exist.",
+  "id": 26910
+}

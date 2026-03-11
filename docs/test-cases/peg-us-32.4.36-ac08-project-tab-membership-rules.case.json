@@ -1,0 +1,15 @@
+{
+  "title": "Project tab shows allowed project memberships and excludes outreach-connected project",
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "3m",
+  "refs": "PS-7920",
+  "custom_preconds": "Authorized user opened contractor card; contractor is spend participant in some projects and outreach partner in at least one campaign.",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "custom_steps": "<ol><li>Open Project tab in contractor card.</li><li>Check project list membership sources.</li><li>Find campaign-linked project where contractor is added through outreach campaign.</li></ol>",
+  "custom_expected": "Project tab shows allowed memberships and excludes projects connected only through outreach campaigns.",
+  "id": 26913
+}

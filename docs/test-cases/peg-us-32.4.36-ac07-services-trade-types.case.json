@@ -1,0 +1,15 @@
+{
+  "title": "Services tab shows contractor trade types",
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "1m",
+  "refs": "PS-7920",
+  "custom_preconds": "Authorized user opened contractor card; contractor has trade types.",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "custom_steps": "<ol><li>Open Services tab in contractor card.</li><li>Review displayed list on Services tab.</li></ol>",
+  "custom_expected": "Services tab shows the list of trade types added for the contractor.",
+  "id": 26912
+}

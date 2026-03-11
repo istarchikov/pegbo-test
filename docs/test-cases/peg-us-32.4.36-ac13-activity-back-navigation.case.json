@@ -1,0 +1,15 @@
+{
+  "title": "Back returns from activity details to previous outreach view",
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "1m",
+  "refs": "PS-7920",
+  "custom_preconds": "Authorized user opened activity details from Outreach tab.",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "custom_steps": "<ol><li>From activity details view, click Back.</li></ol>",
+  "custom_expected": "Back returns user from activity details to the outreach view without details.",
+  "id": 26918
+}

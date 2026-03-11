@@ -1,0 +1,15 @@
+{
+  "title": "Overview tab shows structured services and GC description",
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "2m",
+  "refs": "PS-7920",
+  "custom_preconds": "Authorized user opened contractor card; contractor has structured services and GC description data.",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "custom_steps": "<ol><li>Open Overview tab in contractor card.</li><li>Check structured services block.</li><li>Check general contractor description block.</li></ol>",
+  "custom_expected": "Overview tab shows structured services and general contractor description.",
+  "id": 26911
+}

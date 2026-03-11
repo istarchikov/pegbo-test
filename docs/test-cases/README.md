@@ -9,8 +9,10 @@ Use `*.case.json` files. Example fields:
 - `id` (optional): existing TestRail case ID. If present, script updates case.
 - `section_id` (required for new cases): TestRail section ID where a new case is created.
 - `title` (required): case title.
-- `template_id`, `type_id`, `priority_id`, `estimate`, `refs`, `custom_preconds` (optional): passed to TestRail as-is.
-- `steps` (optional): list of step objects with `content` and `expected`.
+- `template_id`, `type_id`, `priority_id`, `estimate`, `refs`, `custom_preconds`, `custom_steps`, `custom_expected` (optional): passed to TestRail as-is.
+- `custom_steps`: HTML ordered list, for example `<ol><li>Login spend</li><li>Go to Trade Partners</li></ol>`.
+- `custom_expected`: expected result statement for the case.
+- `steps` (optional fallback): list of step objects with `content` and `expected`; script can convert it to `custom_steps`.
 - `custom_fields` (optional): additional custom field map, e.g. `{"custom_automation_type": 1}`.
 
 ## Setup
@@ -21,7 +23,7 @@ Use `*.case.json` files. Example fields:
 export TESTRAIL_BASE_URL="https://<your-company>.testrail.io"
 export TESTRAIL_USER="qa@company.com"
 export TESTRAIL_API_KEY="<api_key>"
-# optional, defaults to custom_steps_separated
+# optional fallback field for legacy steps list, defaults to custom_steps_separated
 export TESTRAIL_STEPS_FIELD="custom_steps_separated"
 ```
 

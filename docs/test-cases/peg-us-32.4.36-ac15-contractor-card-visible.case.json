@@ -1,0 +1,10 @@
+{
+  "id": 26920,
+  "title": "Contractor card is shown from consolidated trade partners list",
+  "priority_id": 2,
+  "type_id": 6,
+  "refs": "PS-7920",
+  "custom_preconds": "Authorized user is on consolidated trade partners list page",
+  "custom_steps": "<ol><li>Open the consolidated trade partners list</li><li>Click contractor entry card trigger</li></ol>",
+  "custom_expected": "The contractor card is opened from the consolidated trade partners list."
+}

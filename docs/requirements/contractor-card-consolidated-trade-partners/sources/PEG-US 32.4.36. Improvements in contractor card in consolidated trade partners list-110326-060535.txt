@@ -1,0 +1,79 @@
+US 32.4.36. Improvements in contractor card in consolidated trade partners list
+Date
+
+29 Dec 2025
+
+Document owner
+
+@Galina Bogacheva
+
+Link to Jira
+
+PS-7920: US 32.4.36. Improvements in contractor
+card in consolidated trade partners list IN DEVELOPMENT
+
+User story
+As General contractor
+
+I want to see all projects in which trade partner participate including projects on outreach stage
+So that I can see full picture of work with trade partner
+Design:
+
+Platform Refinment
+
+Acceptance criteria
+1. When user selects company in trade partners list, no matter if contractor was created based
+
+on building connected supplier, it participates in project as spend participant (supplier or GC)
+or it is added to the outreach campaign, the same card with contractor details should be
+displayed.
+2. On contacts tab in block “Contact person“ should be displayed information about contacts
+added for the contractor:
+- as points of contacts added through user account,
+- points of contacts during crawling or based on building connected invites
+3. If contractor participates in project as supplier or general contractor and for them were added
+some project contacts, they should be displayed grouped by project below contact persons.
+4. For each contact should be displayed:
+- First name
+- Last name
+- Position (if available)
+- Email
+- Phone number
+5. On risk management tab should be displayed infrmation about OSHA incidents if some were
+connected with the contractor.
+
+6. On overview tab should be displayed:
+
+- List of structured services added for the contractor (services in admin panel)
+- General contractor description
+7. On services tab should be displayed list of trade types added for the contractor.
+8. On project tab for the contractor should be dsplayed information about all projects to which
+contractor participayes as spend participant (supplier or general contractor) or outreach
+partner. If contractor is added to some outreach campaign, project connected to the outreach
+campaign shouldn’t be displayed on Project tab.
+9. For each project on tab should be displayed:
+- Project name
+- Contractor role in the project (for suppliers also tier or direct)
+- Name of bid package to which contractor is added in the project (if added). For the first bid
+package should be displayed full name, others should be hidden under number of bid
+packages.
+- Scope of work (for suppliers)
+- Contract amount (for suppliers)
+10. If contractor participates in one project in several roles, information should be grouped by
+project.
+11. If contractor is added to some outreach campaigns, they should be displayed on “Outreach
+tab“.
+For each campaign in the list should be displayed:
+- Campaign name
+- Project name (if available)
+- Bid package (for the first one should be displayed full name, others should be hidden under
+number of bid packages)
+12. In Activity column should be available link to audit log for the contractor. When user clicks on
+“View“ in activity table should be displayed list of calls and emails to the contractor in
+outreach campaign.
+13. User should be able to return to the view without details of activities in campaign by clicking
+“Back“.
+14. On certitificates tab should be displayed information about certificates and licenses of the
+contractor.
+
+

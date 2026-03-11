@@ -1,0 +1,15 @@
+{
+  "id": 26906,
+  "title": "Unified contractor card is shown for all contractor origins",
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "3m",
+  "refs": "PS-7920",
+  "custom_preconds": "Authorized user has access to consolidated trade partners list; test data has contractors from building-connected supplier, spend participant, and outreach campaign.",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "custom_steps": "<ol><li>Open consolidated trade partners list.</li><li>Select company where contractor was created from building-connected supplier.</li><li>Select company where contractor participates as spend participant (supplier or GC).</li><li>Select company where contractor is added to outreach campaign.</li></ol>",
+  "custom_expected": "The same contractor details card is displayed regardless of contractor origin (building-connected, spend participant, or outreach campaign)."
+}

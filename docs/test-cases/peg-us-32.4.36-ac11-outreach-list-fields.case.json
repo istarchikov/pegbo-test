@@ -1,0 +1,15 @@
+{
+  "title": "Outreach tab shows campaign list with required fields",
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "3m",
+  "refs": "PS-7920",
+  "custom_preconds": "Authorized user opened contractor card; contractor is added to outreach campaigns.",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "custom_steps": "<ol><li>Open Outreach tab.</li><li>Verify fields for each campaign row.</li><li>Verify bid package display behavior in outreach row.</li></ol>",
+  "custom_expected": "Outreach tab shows campaign name, project name (if available), and bid package with first item expanded and others collapsed.",
+  "id": 26916
+}

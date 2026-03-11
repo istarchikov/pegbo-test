@@ -1,0 +1,15 @@
+{
+  "title": "Project row displays required project details",
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "3m",
+  "refs": "PS-7920",
+  "custom_preconds": "Authorized user opened Project tab; contractor has at least one supplier project with bid packages.",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "custom_steps": "<ol><li>Open Project tab and select a project row.</li><li>Verify common fields in project row.</li><li>Verify bid package display behavior.</li><li>Verify supplier-specific fields.</li></ol>",
+  "custom_expected": "Each project row shows required fields including role, bid package display rules, and supplier-specific scope and contract amount.",
+  "id": 26914
+}
