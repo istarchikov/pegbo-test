@@ -1,0 +1,24 @@
+{
+  "id": null,
+  "section_id": 123,
+  "title": "Contractor card is shown in consolidated trade partners list",
+  "template_id": 1,
+  "type_id": 1,
+  "priority_id": 2,
+  "estimate": "1m",
+  "refs": "PEG-US-32.4.36-v1",
+  "custom_preconds": "User is authorized and has access to consolidated trade partners list",
+  "steps": [
+    {
+      "content": "Open consolidated trade partners list",
+      "expected": "List page is displayed"
+    },
+    {
+      "content": "Open contractor card from list item",
+      "expected": "Contractor card opens with required fields"
+    }
+  ],
+  "custom_fields": {
+    "custom_automation_type": 1
+  }
+}

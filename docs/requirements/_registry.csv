@@ -1,0 +1,2 @@
+req_id,feature,title,version,source_type,source_link,local_path,status,owner,date_added,notes
+PEG-US-32.4.36-v1,contractor-card-consolidated-trade-partners,"Improvements in contractor card in consolidated trade partners list",32.4.36,file,TBD,"docs/requirements/contractor-card-consolidated-trade-partners/sources/PEG-US 32.4.36. Improvements in contractor card in consolidated trade partners list-110326-060535.pdf",active,TBD,2026-03-11,"Initial import from shared PDF"
