@@ -33,6 +33,9 @@ Agents must keep requirements, test cases, and TestRail synchronization consiste
 - Use `scripts/testrail_sync.py` for create/update operations.
 - Default to `--dry-run` before real sync.
 - Do not push anything to TestRail unless user explicitly requests sync.
+- Never delete sections, test cases, or files in TestRail.
+- If duplicates are detected, stop and ask the user how to proceed before making changes.
+- In duplicate reports, list conflicting options: by `id` for test cases, and by title for both sections and test cases.
 - For bulk uploads, confirm target `section_id` and case scope first.
 
 ## Change Quality
