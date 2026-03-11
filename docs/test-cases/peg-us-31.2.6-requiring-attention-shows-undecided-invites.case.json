@@ -1,0 +1,15 @@
+{
+  "section_id": 123,
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "3m",
+  "refs": "PS-8976",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "title": "Requiring attention shows undecided invites only",
+  "custom_preconds": "Authorized GC user opens Dashboard tab; bid package has invites with status Undecided and other statuses.",
+  "custom_steps": "<ol><li>Open contractors requiring attention block.</li><li>Inspect list entries and risk reason text.</li></ol>",
+  "custom_expected": "The Contractors Requiring Attention block displays only Undecided invites and static risk reason text."
+}

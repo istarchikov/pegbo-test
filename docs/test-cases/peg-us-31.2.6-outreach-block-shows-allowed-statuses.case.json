@@ -1,0 +1,15 @@
+{
+  "section_id": 123,
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "3m",
+  "refs": "PS-8976",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "title": "Outreach block shows active and not started campaigns",
+  "custom_preconds": "Authorized GC user opens Dashboard tab; bid package has campaigns in Active and Not started statuses.",
+  "custom_steps": "<ol><li>Open Active outreach campaigns block.</li><li>Inspect listed campaigns and click a campaign entry.</li></ol>",
+  "custom_expected": "The Outreach block shows only Active and Not started campaigns, with total trade partners and link to campaign details."
+}

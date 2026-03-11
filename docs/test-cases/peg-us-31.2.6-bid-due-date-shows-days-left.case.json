@@ -1,0 +1,15 @@
+{
+  "section_id": 123,
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "3m",
+  "refs": "PS-8976",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "title": "Bid due date block shows date and days left",
+  "custom_preconds": "Authorized GC user opens Dashboard tab for eligible bid package with configured bid due date.",
+  "custom_steps": "<ol><li>Open bid due date block.</li><li>Review due date information in the block.</li></ol>",
+  "custom_expected": "The Bid Due Date block displays bid due date and the number of days left."
+}

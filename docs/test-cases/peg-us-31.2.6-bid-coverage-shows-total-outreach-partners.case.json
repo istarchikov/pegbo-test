@@ -1,0 +1,15 @@
+{
+  "section_id": 123,
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "3m",
+  "refs": "PS-8976",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "title": "Bid coverage block shows total outreach partners",
+  "custom_preconds": "Authorized GC user opens Dashboard tab for eligible bid package with outreach partners.",
+  "custom_steps": "<ol><li>Open Bid package coverage block.</li><li>Review displayed metrics inside the block.</li></ol>",
+  "custom_expected": "The Bid Coverage block displays coverage status and the total number of outreach partners in the bid package."
+}

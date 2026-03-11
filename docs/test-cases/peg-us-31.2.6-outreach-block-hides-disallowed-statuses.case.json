@@ -1,0 +1,15 @@
+{
+  "section_id": 123,
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "3m",
+  "refs": "PS-8976",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "title": "Outreach block hides campaigns with disallowed statuses",
+  "custom_preconds": "Authorized GC user opens Dashboard tab; bid package has campaigns with statuses other than Active and Not started.",
+  "custom_steps": "<ol><li>Open Active outreach campaigns block.</li><li>Inspect campaigns list.</li></ol>",
+  "custom_expected": "The Outreach block does not display campaigns with statuses other than Active or Not started."
+}

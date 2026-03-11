@@ -1,0 +1,15 @@
+{
+  "section_id": 123,
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "3m",
+  "refs": "PS-8976",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "title": "Dashboard shows all required analytics blocks",
+  "custom_preconds": "Authorized GC user opens Dashboard tab for eligible bid package.",
+  "custom_steps": "<ol><li>Open Dashboard tab.</li><li>Inspect blocks shown on dashboard.</li></ol>",
+  "custom_expected": "The Dashboard displays Bid Coverage, Invites by Status chart, Bid Due Date, Active Outreach Campaigns, and Contractors Requiring Attention blocks."
+}

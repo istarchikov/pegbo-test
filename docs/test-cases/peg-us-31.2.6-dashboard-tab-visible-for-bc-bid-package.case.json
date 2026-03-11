@@ -1,0 +1,15 @@
+{
+  "section_id": 123,
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "3m",
+  "refs": "PS-8976",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "title": "Dashboard tab opens for BC bid package",
+  "custom_preconds": "Authorized GC user opens a project created from building connected project; selected bid package is created from building connected bid package.",
+  "custom_steps": "<ol><li>Open project bid packages list.</li><li>Click bid package name created from building connected bid package.</li></ol>",
+  "custom_expected": "The Dashboard tab is displayed for a BC-origin bid package."
+}

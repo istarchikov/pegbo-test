@@ -1,0 +1,15 @@
+{
+  "section_id": 123,
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "3m",
+  "refs": "PS-8976",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "title": "Call action is enabled when phone is available",
+  "custom_preconds": "Authorized GC user opens contractors requiring attention block; selected contractor has phone number.",
+  "custom_steps": "<ol><li>Open contractors requiring attention block.</li><li>Locate contractor entry with phone number.</li><li>Click call action for that contractor.</li></ol>",
+  "custom_expected": "The Call action is enabled for a contractor with phone number and starts the call flow."
+}

@@ -1,0 +1,15 @@
+{
+  "section_id": 123,
+  "template_id": 1,
+  "type_id": 6,
+  "priority_id": 2,
+  "estimate": "3m",
+  "refs": "PS-8976",
+  "custom_fields": {
+    "custom_automation_type": 1
+  },
+  "title": "Call and email actions are disabled without contacts",
+  "custom_preconds": "Authorized GC user opens contractors requiring attention block; selected contractor has no phone and no email.",
+  "custom_steps": "<ol><li>Open contractors requiring attention block.</li><li>Locate contractor entry without phone and email.</li><li>Check state of call and email actions.</li></ol>",
+  "custom_expected": "The Call and Email actions are disabled when both phone number and email are missing."
+}

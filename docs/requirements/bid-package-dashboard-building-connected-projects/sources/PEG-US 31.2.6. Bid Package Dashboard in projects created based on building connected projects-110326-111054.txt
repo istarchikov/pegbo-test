@@ -1,0 +1,47 @@
+US 31.2.6. Bid Package Dashboard in projects created based on building
+connected projects
+             Date                 5 Mar 2026
+             Document owner       @Galina Bogacheva
+             Link to Jira           PS-8976: US 31.2.6. Bid Package Dashboard in pro
+                                  jects created based on BC projects IN DEVELOPMENT
+
+User story
+
+AS General contractor
+I want to see basic analytics for each bid package based on invites statuses
+So that I can quickly analyse situation and change my outreach stategy
+Design:      Platform Refinment
+Acceptance criteria
+1. In projects created based on building connected projects when user clicks on bid package
+   name in list of bid packages if this bid package was created based on building connected bid
+   package, should be opened new tab “Dashboard“.
+2. List of trade partners in bid package should be moved to the separate tab.
+
+3. On the bid package dashboard in form of separate blocks should be displayed:
+
+   - Bid package coverage (should be calculated the same as described in PS-8670: Project:
+    Bid Packages list. Show Bid coverage notification (green/yellow/red) DONE )
+   - Number of invites divided by status in the form of bar chart
+   - Bid due date for bid package if it is available
+   - Active outreach campaigns
+   - List of contractors requiring attention
+4. In bid coverage block in addition to bid coverage should be displayed total number of
+   outreach partners in bid package.
+5. From bid coverage block user should be able to move to the form for adding new trade
+   partners to bid package (described in US 32.4.38. Option to add trade partner directly to th
+    e bid package in the project )
+6. In bid due date block it should be displayed how many days left till bid due date. If bid due
+   date is not available for the bid package, block should be displayed empty and days count
+    shouldn’t display at all.
+ 7. In block with outreach campaigns should be displayed only campaigns in status “Active“ or
+
+    “Not started“. User should be able to move to campaign details from the block. It should be
+    displayed also total number of trade partners in the campaign.
+ 8. In list of trade partners requiring attention should be displayed contractor invites for which
+    have status “undecided“. Risk reason should be static text.
+ 9. If for the contractor in this block is available phone number, user should be able to call them.
+
+10. If contractor has email, user should be able to send email.
+
+11. If phone number or email is not available, options to call or email should be not active.
+
